@@ -1,0 +1,137 @@
+/* ===== INDIGO - PURPLE GLASS THEME ===== */
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+}
+
+/* Glass Form */
+.form-control {
+  width: 380px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #eef2ff;
+  margin-bottom: 10px;
+}
+
+/* Input */
+.input-field {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  height: 46px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  padding-left: 14px;
+  font-size: 15px;
+
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.input:focus {
+  outline: 2px solid #818cf8;
+}
+
+/* Floating label */
+.label {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #c7d2fe;
+  pointer-events: none;
+  transition: 0.3s ease;
+  background: transparent;
+}
+
+.input:focus ~ .label,
+.input:valid ~ .label {
+  top: -7px;
+  left: 10px;
+  font-size: 12px;
+  color: #a5b4fc;
+  background: rgba(15, 23, 42, 0.9);
+  padding: 0 6px;
+  border-radius: 6px;
+}
+
+/* Forgot password */
+.forgot {
+  text-align: right;
+  font-size: 14px;
+  color: #c7d2fe;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.submit-btn {
+  margin-top: 20px;
+  height: 50px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45);
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.6);
+}
+/* hien thi mat khau*/
+.toggle-password {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #c7d2fe;
+  user-select: none;
+}
+
+.toggle-password:hover {
+  color: #a5b4fc;
+}
