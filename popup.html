@@ -1,0 +1,34 @@
+<div id="book-popup-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden z-40"></div>
+
+<div id="book-popup" class="fixed inset-0 flex items-center justify-center hidden z-50">
+    <div class="glass-panel w-full max-w-lg rounded-2xl p-8 relative">
+
+        <button onclick="closeBookPopup()" class="absolute top-4 right-4 text-slate-400 hover:text-rose-400">
+            <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+
+        <h2 class="text-2xl font-bold text-center mb-6 bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-purple-300">
+            📚 Thêm sách mới
+        </h2>
+
+        <form class="space-y-4">
+            <input class="glass-input w-full rounded-xl px-4 py-2" placeholder="Tên sách">
+            <input class="glass-input w-full rounded-xl px-4 py-2" placeholder="Tác giả">
+            <input class="glass-input w-full rounded-xl px-4 py-2" placeholder="ISBN">
+
+            <div class="grid grid-cols-2 gap-4">
+                <input class="glass-input w-full rounded-xl px-4 py-2" placeholder="Vị trí / Kệ">
+                <input type="number" class="glass-input w-full rounded-xl px-4 py-2" placeholder="Số lượng">
+            </div>
+
+            <div class="flex gap-4 pt-4">
+                <button type="button" onclick="closeBookPopup()" class="flex-1 py-2 rounded-xl bg-white/10 hover:bg-white/20">
+                    Hủy
+                </button>
+                <button class="flex-1 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+                    Lưu sách
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
